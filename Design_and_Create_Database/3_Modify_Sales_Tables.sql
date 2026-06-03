@@ -1,35 +1,47 @@
-COPY customer_info_dim
-FROM 'C:\Users\lewis\Desktop\Olist_E-Commerce_Database_Design_and_Analysis_Project\csv_files\customer_info_dim.csv'
+COPY sales202501
+FROM 'C:\Users\lewis\Desktop\Projects\Sales_RFM_project\Data\sales202501.csv'
 WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');
 
-COPY geolocation_dim
-FROM 'C:\Users\lewis\Desktop\Olist_E-Commerce_Database_Design_and_Analysis_Project\csv_files\geolocation_dim.csv'
+COPY sales202502
+FROM 'C:\Users\lewis\Desktop\Projects\Sales_RFM_project\Data\sales202502.csv'
 WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');
 
-COPY product_info_dim
-FROM 'C:\Users\lewis\Desktop\Olist_E-Commerce_Database_Design_and_Analysis_Project\csv_files\product_info_dim.csv'
+COPY sales202503
+FROM 'C:\Users\lewis\Desktop\Projects\Sales_RFM_project\Data\sales202503.csv'
 WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');
 
-COPY sellers_dim
-FROM 'C:\Users\lewis\Desktop\Olist_E-Commerce_Database_Design_and_Analysis_Project\csv_files\sellers_dim.csv'
+COPY sales202504
+FROM 'C:\Users\lewis\Desktop\Projects\Sales_RFM_project\Data\sales202504.csv'
 WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');
 
-COPY product_category_name_dim
-FROM 'C:\Users\lewis\Desktop\Olist_E-Commerce_Database_Design_and_Analysis_Project\csv_files\product_category_name_dim.csv'
+COPY sales202505
+FROM 'C:\Users\lewis\Desktop\Projects\Sales_RFM_project\Data\sales202505.csv'
 WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');
 
-COPY orders_fact
-FROM 'C:\Users\lewis\Desktop\Olist_E-Commerce_Database_Design_and_Analysis_Project\csv_files\orders_fact.csv'
+COPY sales202506
+FROM 'C:\Users\lewis\Desktop\Projects\Sales_RFM_project\Data\sales202506.csv'
 WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');
 
-COPY order_items_fact
-FROM 'C:\Users\lewis\Desktop\Olist_E-Commerce_Database_Design_and_Analysis_Project\csv_files\order_items_fact.csv'
+COPY sales202507
+FROM 'C:\Users\lewis\Desktop\Projects\Sales_RFM_project\Data\sales202507.csv'
 WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');
 
-COPY order_payments_fact
-FROM 'C:\Users\lewis\Desktop\Olist_E-Commerce_Database_Design_and_Analysis_Project\csv_files\order_payments_fact.csv'
+COPY sales202508
+FROM 'C:\Users\lewis\Desktop\Projects\Sales_RFM_project\Data\sales202508.csv'
 WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');
 
-COPY reviews_dim
-FROM 'C:\Users\lewis\Desktop\Olist_E-Commerce_Database_Design_and_Analysis_Project\csv_files\reviews_dim.csv'
+COPY sales202509
+FROM 'C:\Users\lewis\Desktop\Projects\Sales_RFM_project\Data\sales202509.csv'
+WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');
+
+COPY sales202510
+FROM 'C:\Users\lewis\Desktop\Projects\Sales_RFM_project\Data\sales202510.csv'
+WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');
+
+COPY sales202511
+FROM 'C:\Users\lewis\Desktop\Projects\Sales_RFM_project\Data\sales202511.csv'
+WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');
+
+COPY sales202512
+FROM 'C:\Users\lewis\Desktop\Projects\Sales_RFM_project\Data\sales202512.csv'
 WITH (FORMAT csv, HEADER true, DELIMITER ',', ENCODING 'UTF8');
